@@ -7,9 +7,3 @@ Universitet talabalarining amaliy topshiriqlarini qabul qilish veb-tizimi. Talab
 
 ## Foydalanish
 Talaba tizimga kiradi va topshiriq yuklaydi. O'qituvchi topshiriqlarni ko'radi va baholaydi. Administrator kurslar va foydalanuvchilarni boshqaradi.
-
-## Jamoa
-Loyiha rahbari: Ulug'bekov Izzatbek. Guruh: ______
-
-## Litsenziya
-MIT
